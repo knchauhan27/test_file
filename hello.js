@@ -7,3 +7,5 @@ function sum(a, b) {
 
 //This is to check if changes committed in Hello branch but not in main branch
 //this would create a conflict; lets do this baby;
+
+//this would be conflict 2 for master2 branch
